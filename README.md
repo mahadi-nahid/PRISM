@@ -1,6 +1,6 @@
 # PRISM: Agentic Retrieval with LLMs for Multi-Hop Question Answering
 
-<image src="Figures/method.png">
+<image src="method.png">
 
 ## Abstract 
 
