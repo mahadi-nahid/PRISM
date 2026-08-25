@@ -1,7 +1,13 @@
 # PRISM: Agentic Retrieval with LLMs for Multi-Hop Question Answering
 
+### We propose an agentic retrieval framework for multi-hop QA that balances precision and recall via iterative LLM agents, yielding compact evidence, outperforming baselines, and boosting QA accuracy with less irrelevant context.
+
+
+
 <image src="method.png">
 
+
+  
 ## Abstract 
 
 > Retrieval plays a central role in multi-hop question answering (QA), where answering complex questions requires gathering multiple pieces of evidence.
