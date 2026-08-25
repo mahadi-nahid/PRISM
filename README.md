@@ -1,5 +1,7 @@
 # PRISM: Agentic Retrieval with LLMs for Multi-Hop Question Answering
 
+<image src="Figures/method.png">
+
 ## Abstract 
 
 > Retrieval plays a central role in multi-hop question answering (QA), where answering complex questions requires gathering multiple pieces of evidence.
